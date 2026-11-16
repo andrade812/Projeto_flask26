@@ -28,6 +28,10 @@ def disciplinas():
 def tabuada(n):
     return render_template("tabuada.html", n=n)
 
+@app.route("/tabuadas")
+def tabuadas():
+    return render_template("tabuadas.html")
+
 
 if __name__ == "__main__":
     # host=0.0.0.0 permite o encaminhamento da porta no Codespaces.
