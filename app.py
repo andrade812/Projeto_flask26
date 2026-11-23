@@ -36,7 +36,7 @@ def tabuadas():
 @app.route("/curso/")
 def listar_curso():
     curso = curso_service.listar()
-    return render_template("curso/listar.html", curso=cursos)
+    return render_template("curso/listar.html", curso=curso)
 
 
 if __name__ == "__main__":
