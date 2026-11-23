@@ -4,4 +4,4 @@ lista_aluno = [
     {"id": 3, "nome": "Técnico em Eletrotécnica","Area": "Controle e Processos Industriais"},
 ]
 def listar():
-    return lista_curso
+    return listar_curso
