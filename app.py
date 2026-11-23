@@ -33,7 +33,7 @@ def tabuada(n):
 def tabuadas():
     return render_template("tabuadas.html")
 
-@app.route("/cursos/")
+@app.route("/curso/")
 def listar_curso():
     curso = curso_service.listar()
     return render_template("curso/listar.html", cursos=curso)
