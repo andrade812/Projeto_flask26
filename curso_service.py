@@ -3,5 +3,5 @@ lista_aluno = [
     {"id": 2, "nome": "Técnico em Administração","Area": "Gestão e Negócios"},
     {"id": 3, "nome": "Técnico em Eletrotécnica","Area": "Controle e Processos Industriais"},
 ]
-def curso():
+def cursos():
     return lista_aluno
