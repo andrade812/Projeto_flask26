@@ -37,3 +37,8 @@ def editar(id_aluno, nome, telefone, cidade):
         aluno ["cidade"] = cidade
     return aluno
 
+def remover(id_aluno):
+    aluno = buscar (id_aluno)
+    if aluno is not None:
+        lista_aluno.remove(aluno)
+    return aluno
