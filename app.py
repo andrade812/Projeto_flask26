@@ -76,6 +76,11 @@ def remover_aluno(id_aluno):
     aluno_service.remover(id_aluno)
     return redirect("/aluno/")
 
+@app.route("/aluno/relatorio")
+def relatorio_aluno():
+    alunos = aluno_service.listar()
+    return render_template("aluno/relatorio.html", alunos=alunos)
+
 
 if __name__ == "__main__":
     # host=0.0.0.0 permite o encaminhamento da porta no Codespaces.
